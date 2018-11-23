@@ -5,7 +5,11 @@ Notebook source from:
 - Individual packages pulled in
 - Demo notebooks with several packages mixed in
 
-Rendering to the rest of the world would come through [Jupyter Books](https://github.com/choldgraf/jupyter-book). 
+Rendering to the rest of the world would come through [Jupyter Books](https://github.com/choldgraf/jupyter-book).
+
+## Development
+
+Currently over at @darribas [`nb2.0`](https://github.com/darribas/notebooks/tree/nbs2.0) branch. 
 
 ## Relevant examples
 
